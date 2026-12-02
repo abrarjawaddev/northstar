@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b12">
+<title>Northstar — Turn growth into a system</title>
+<meta name="description" content="A practical growth operating system for ambitious businesses. Find bottlenecks, prioritize experiments, and turn customer insight into measurable action.">
+<style>
+:root{--bg:#080b12;--panel:#101622;--panel2:#141d2b;--text:#f4f7fb;--muted:#9ba8ba;--line:#263246;--lime:#c7f36b;--cyan:#79e2dc;--purple:#a99aff;--radius:22px;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#1c2940 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{display:flex;gap:11px;align-items:center;font-weight:800;letter-spacing:-.04em;font-size:21px}.mark{width:30px;height:30px;border-radius:10px;background:var(--lime);display:grid;place-items:center;color:#10150a;font-weight:900}.navlinks{display:flex;gap:30px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}.navright{display:flex;gap:12px;align-items:center}.btn{border:0;border-radius:999px;padding:13px 19px;font-weight:750;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;justify-content:center;gap:8px}.btn:hover{transform:translateY(-2px)}.primary{background:var(--lime);color:#10150a}.secondary{background:#ffffff0b;color:var(--text);border:1px solid var(--line)}.small{padding:10px 15px;font-size:13px}.hero{padding:92px 0 74px;display:grid;grid-template-columns:1.04fr .96fr;gap:55px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--lime);font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.dot{width:7px;height:7px;background:var(--lime);border-radius:50%;box-shadow:0 0 15px var(--lime)}h1{font-size:clamp(46px,6vw,76px);line-height:.99;letter-spacing:-.065em;margin:22px 0}.gradient{background:linear-gradient(100deg,#fff 10%,#b9c9d9 55%,var(--lime));-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:18px;max-width:570px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 25px}.micro{color:#77869a;font-size:12px}.dashboard{position:relative;background:linear-gradient(145deg,#172235,#0d131e);border:1px solid #34445c;border-radius:28px;padding:22px;box-shadow:0 35px 100px #0008;transform:rotate(1deg)}.dash-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}.live{color:var(--lime);font-weight:700}.metric-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}.metric{background:#ffffff08;border:1px solid #ffffff0c;border-radius:16px;padding:16px}.metric span{display:block;color:var(--muted);font-size:11px}.metric strong{display:block;font-size:26px;letter-spacing:-.04em;margin:6px 0}.up{color:var(--lime);font-size:11px}.chart{height:155px;background:#ffffff06;border-radius:16px;padding:14px;position:relative;overflow:hidden}.chart svg{width:100%;height:100%}.chart-label{position:absolute;top:12px;left:14px;color:var(--muted);font-size:11px}.dash-bottom{display:flex;justify-content:space-between;margin-top:14px;color:var(--muted);font-size:11px}.trust{padding:23px 0 55px;border-top:1px solid #ffffff10;border-bottom:1px solid #ffffff10;text-align:center;color:#718096;font-size:11px;letter-spacing:.16em;text-transform:uppercase}.trustrow{display:flex;justify-content:space-around;gap:20px;flex-wrap:wrap;margin-top:18px;color:#a5b0bf;font-size:15px;font-weight:750;letter-spacing:-.03em;text-transform:none}.section{padding:94px 0}.section-head{max-width:680px;margin-bottom:42px}.section-head h2{font-size:clamp(34px,4vw,52px);line-height:1.05;letter-spacing:-.055em;margin:14px 0}.section-head p{color:var(--muted);font-size:17px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#131d2b,#0e141e);border:1px solid var(--line);border-radius:var(--radius);padding:25px}.icon{width:42px;height:42px;border-radius:13px;background:#c7f36b18;color:var(--lime);display:grid;place-items:center;font-size:20px}.card h3{margin:22px 0 8px;font-size:20px;letter-spacing:-.03em}.card p{margin:0;color:var(--muted);font-size:14px}.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.steps{display:grid;gap:12px}.step{display:flex;gap:16px;padding:17px;border:1px solid var(--line);border-radius:16px;background:#ffffff05}.num{flex:0 0 32px;height:32px;border-radius:10px;background:#c7f36b18;color:var(--lime);display:grid;place-items:center;font-weight:800;font-size:13px}.step strong{display:block}.step p{margin:4px 0 0;color:var(--muted);font-size:13px}.calculator{background:linear-gradient(145deg,#182338,#101722);border:1px solid #35445b;border-radius:26px;padding:28px}.calculator h3{margin:0 0 6px;font-size:24px}.calculator>p{color:var(--muted);font-size:13px;margin:0 0 24px}.field{margin:17px 0}.field label{display:flex;justify-content:space-between;color:#c5cfdb;font-size:13px;margin-bottom:8px}.field output{color:var(--lime);font-weight:800}.field input{width:100%;accent-color:var(--lime)}.result{background:#c7f36b12;border:1px solid #c7f36b55;border-radius:16px;padding:18px;margin-top:20px}.result small{color:#b4c39e}.result strong{display:block;font-size:34px;color:var(--lime);letter-spacing:-.04em}.disclaimer{color:#8592a4;font-size:11px;margin-top:12px}.quote{font-size:25px;line-height:1.3;letter-spacing:-.03em}.quote small{display:block;color:var(--muted);font-size:12px;letter-spacing:0;margin-top:18px}.cta{padding:65px 0}.cta-box{border:1px solid #43533b;background:radial-gradient(circle at 85% 0,#536a332e,transparent 35%),linear-gradient(120deg,#18251b,#111b20);border-radius:28px;padding:48px;display:flex;align-items:center;justify-content:space-between;gap:30px}.cta h2{font-size:clamp(32px,4vw,48px);line-height:1.04;letter-spacing:-.05em;margin:0 0 10px}.cta p{color:#aeb9ad;margin:0}.footer{border-top:1px solid #ffffff12;padding:28px 0 42px;color:#7f8da0;font-size:12px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.modal{position:fixed;inset:0;background:#02050bd9;display:none;place-items:center;padding:20px;z-index:10}.modal.open{display:grid}.modalbox{width:min(480px,100%);background:#111a28;border:1px solid #39485d;border-radius:22px;padding:28px;position:relative}.modalbox h3{font-size:25px;margin:0 0 8px}.modalbox p{color:var(--muted);font-size:13px}.close{position:absolute;right:16px;top:14px;background:none;color:white;border:0;font-size:24px;cursor:pointer}.formrow{margin:14px 0}.formrow label{display:block;font-size:12px;color:#b9c5d4;margin-bottom:6px}.formrow input,.formrow select{width:100%;padding:12px 13px;background:#0a101a;border:1px solid #344258;border-radius:10px;color:white}.formrow input:focus,.formrow select:focus{outline:2px solid #c7f36b66}.notice{font-size:11px;color:#8492a4;margin-top:12px}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#e7f6cb;color:#111;padding:12px 18px;border-radius:99px;font-weight:700;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:20}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:850px){.hero,.split{grid-template-columns:1fr}.hero{padding-top:65px}.dashboard{transform:none}.cards{grid-template-columns:1fr 1fr}.navlinks{display:none}.cta-box{align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,var(--max))}.nav{height:70px}.navright .secondary{display:none}.hero{gap:36px;padding:54px 0}.hero p{font-size:16px}.cards{grid-template-columns:1fr}.section{padding:68px 0}.calculator{padding:20px}.cta-box{padding:30px 23px}.metric strong{font-size:23px}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#"><span class="mark">N</span> northstar<span style="color:var(--lime)">.</span></a>
+  <nav class="navlinks"><a href="#platform">Platform</a><a href="#method">How it works</a><a href="#calculator">Growth calculator</a></nav>
+  <div class="navright"><a class="btn secondary small" href="#platform">Explore</a><button class="btn primary small" data-open>Get the blueprint ↗</button></div>
+</header>
+<main>
+<section class="wrap hero">
+  <div>
+    <div class="eyebrow"><span class="dot"></span> The growth operating system</div>
+    <h1>Make growth a <span class="gradient">repeatable</span> system.</h1>
+    <p>Northstar helps ambitious teams find the real constraint, focus on the highest-leverage moves, and turn customer insight into measurable growth.</p>
+    <div class="hero-actions"><button class="btn primary" data-open>Build my growth plan <span>↗</span></button><a class="btn secondary" href="#method">See how it works ↓</a></div>
+    <div class="micro">Built for clarity, not hype. No guaranteed outcomes or magic revenue claims.</div>
+  </div>
+  <div class="dashboard" aria-label="Illustrative growth dashboard">
+    <div class="dash-top"><span>YOUR BUSINESS / OVERVIEW</span><span class="live">● LIVE CONCEPT</span></div>
+    <div class="metric-grid">
+      <div class="metric"><span>Qualified opportunities</span><strong>+28%</strong><div class="up">↗ Illustrative trend</div></div>
+      <div class="metric"><span>Conversion rate</span><strong>4.8%</strong><div class="up">↗ Example metric</div></div>
+      <div class="metric"><span>Experiment velocity</span><strong>12</strong><div class="up">This month · example</div></div>
+      <div class="metric"><span>Customer insight</span><strong>86%</strong><div class="up">Signal coverage · example</div></div>
+    </div>
+    <div class="chart"><span class="chart-label">Illustrative growth momentum</span><svg viewBox="0 0 500 130" preserveAspectRatio="none" role="img" aria-label="Illustrative upward trend line"><defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#c7f36b" stop-opacity=".3"/><stop offset="1" stop-color="#c7f36b" stop-opacity="0"/></linearGradient></defs><path d="M0 108 C35 100 48 110 80 88 S130 95 160 70 S205 84 240 60 S290 68 325 43 S370 56 405 24 S455 30 500 8 L500 130 L0 130Z" fill="url(#fill)"/><path d="M0 108 C35 100 48 110 80 88 S130 95 160 70 S205 84 240 60 S290 68 325 43 S370 56 405 24 S455 30 500 8" fill="none" stroke="#c7f36b" stroke-width="3" stroke-linecap="round"/></svg></div>
+    <div class="dash-bottom"><span>DEMO DATA · NOT CUSTOMER RESULTS</span><span>Strategy → execution</span></div>
+  </div>
+</section>
+<section class="wrap trust"><div>One connected system for the work that matters</div><div class="trustrow"><span>INSIGHT</span><span>POSITIONING</span><span>ACQUISITION</span><span>CONVERSION</span><span>RETENTION</span></div></section>
+<section class="wrap section" id="platform">
+  <div class="section-head"><div class="eyebrow">The platform</div><h2>Less random activity.<br><span class="gradient">More useful momentum.</span></h2><p>Most teams don't need another dashboard full of noise. They need a clear view of what is limiting growth and a disciplined way to test improvements.</p></div>
+  <div class="cards">
+    <article class="card"><div class="icon">⌕</div><h3>Find the constraint</h3><p>Map the customer journey and identify where attention, trust, or demand is being lost.</p></article>
+    <article class="card"><div class="icon">✳</div><h3>Prioritize the moves</h3><p>Rank ideas by expected impact, confidence, effort, and time-to-learn—not by whoever shouts loudest.</p></article>
+    <article class="card"><div class="icon">↗</div><h3>Learn and compound</h3><p>Run focused experiments, record what happened, and turn evidence into the next decision.</p></article>
+  </div>
+</section>
+<section class="wrap section" id="method">
+  <div class="split">
+    <div><div class="eyebrow">A simple operating rhythm</div><div class="section-head"><h2>From guesswork to a <span class="gradient">growth loop.</span></h2><p>Northstar gives your team a practical cadence. Start small, measure honestly, and scale only what works.</p></div>
+      <div class="steps">
+        <div class="step"><span class="num">01</span><div><strong>Diagnose</strong><p>Understand the offer, audience, funnel, economics, and biggest friction points.</p></div></div>
+        <div class="step"><span class="num">02</span><div><strong>Choose one priority</strong><p>Pick a testable opportunity with a clear metric and a realistic scope.</p></div></div>
+        <div class="step"><span class="num">03</span><div><strong>Ship and measure</strong><p>Launch the smallest useful test and compare results with a baseline.</p></div></div>
+        <div class="step"><span class="num">04</span><div><strong>Keep what earns its place</strong><p>Document the learning, improve the system, and repeat.</p></div></div>
+      </div>
+    </div>
+    <div class="calculator" id="calculator">
+      <div class="eyebrow">Interactive tool</div><h3>What could a small lift mean?</h3><p>Model a hypothetical improvement to your monthly sales. Change the inputs to explore scenarios.</p>
+      <div class="field"><label for="visitors">Monthly visitors <output id="visitorsOut">10,000</output></label><input id="visitors" type="range" min="500" max="100000" step="500" value="10000"></div>
+      <div class="field"><label for="conversion">Current conversion rate <output id="conversionOut">2.0%</output></label><input id="conversion" type="range" min="0.5" max="10" step="0.1" value="2"></div>
+      <div class="field"><label for="order">Average order value <output id="orderOut">$50</output></label><input id="order" type="range" min="5" max="1000" step="5" value="50"></div>
+      <div class="field"><label for="lift">Hypothetical conversion lift <output id="liftOut">15%</output></label><input id="lift" type="range" min="0" max="100" step="1" value="15"></div>
+      <div class="result"><small>Illustrative additional monthly revenue</small><strong id="result">$1,500</strong><small id="detail">Based on the assumptions above, before costs, refunds, and taxes.</small></div>
+      <div class="disclaimer">Scenario only—not a forecast, promise, or guarantee. Actual results depend on your business, traffic quality, costs, and execution.</div>
+    </div>
+  </div>
+</section>
+<section class="wrap section">
+  <div class="split">
+    <div class="card"><div class="eyebrow">A better question</div><p class="quote">“What is the one thing we can learn this week that would make next week’s decision smarter?”<small>THE NORTHSTAR PRINCIPLE</small></p></div>
+    <div><div class="eyebrow">Designed for real operators</div><div class="section-head"><h2>Built around <span class="gradient">evidence.</span></h2><p>Northstar is a concept for founders and small teams who want a practical system—not inflated promises, vanity metrics, or a fake shortcut to overnight success.</p></div><a class="btn secondary" href="#calculator">Explore the scenario tool ↗</a></div>
+  </div>
+</section>
+<section class="wrap cta">
+  <div class="cta-box"><div><div class="eyebrow">Start with the fundamentals</div><h2>Your next growth move<br>starts with clarity.</h2><p>Get a concise diagnostic outline for your business.</p></div><button class="btn primary" data-open>Get the blueprint ↗</button></div>
+</section>
+</main>
+<footer class="wrap footer"><span>© <span id="year"></span> Northstar. A growth system concept.</span><span>Illustrative interface · Replace demo content with verified business data.</span><span><a href="#platform">Platform</a> &nbsp;·&nbsp; <a href="#method">Method</a> &nbsp;·&nbsp; <a href="#calculator">Calculator</a></span></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modalbox"><button class="close" id="close" aria-label="Close">×</button><div class="eyebrow">Free starter blueprint</div><h3 id="modalTitle">Get your growth outline.</h3><p>This demo form runs locally in your browser. Connect a secure form service or backend before collecting real customer information.</p>
+    <form id="leadForm">
+      <div class="formrow"><label for="name">Your name</label><input id="name" name="name" required maxlength="80" placeholder="Name"></div>
+      <div class="formrow"><label for="email">Email address</label><input id="email" name="email" type="email" required maxlength="120" placeholder="you@example.com"></div>
+      <div class="formrow"><label for="business">What best describes your business?</label><select id="business" name="business"><option>Local business</option><option>Online store</option><option>Service business</option><option>Software / startup</option><option>Other</option></select></div>
+      <button class="btn primary" type="submit" style="width:100%">Create my outline ↗</button>
+      <div class="notice">No data is sent or stored by this standalone demo.</div>
+    </form>
+  </div>
+</div>
+<div class="toast" id="toast" role="status">Demo complete — connect a backend to receive submissions.</div>
+<script>
+const $=s=>document.querySelector(s);
+const fmt=n=>new Intl.NumberFormat('en-US',{maximumFractionDigits:0}).format(n);
+function calculate(){
+ const visitors=+$('#visitors').value, rate=+$('#conversion').value, order=+$('#order').value, lift=+$('#lift').value;
+ const extra=visitors*(rate/100)*(lift/100)*order;
+ $('#visitorsOut').textContent=fmt(visitors);$('#conversionOut').textContent=rate.toFixed(1)+'%';
+ $('#orderOut').textContent='$'+fmt(order);$('#liftOut').textContent=lift+'%';
+ $('#result').textContent='$'+fmt(extra);$('#detail').textContent=`About ${fmt(visitors*(rate/100)*(lift/100))} additional orders per month under this scenario.`;
+}
+['visitors','conversion','order','lift'].forEach(id=>$('#'+id).addEventListener('input',calculate));calculate();
+$('#year').textContent=new Date().getFullYear();
+const modal=$('#modal');document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{modal.classList.add('open');$('#name').focus()}));
+function closeModal(){modal.classList.remove('open')}$('#close').addEventListener('click',closeModal);
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+$('#leadForm').addEventListener('submit',e=>{e.preventDefault();closeModal();$('#toast').classList.add('show');setTimeout(()=>$('#toast').classList.remove('show'),4200);e.target.reset()});
+</script>
+</body>
+</html>
